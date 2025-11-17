@@ -23,6 +23,8 @@ This command‑line tool extracts recipes from a PDF file and uploads them to a 
 3. **Extract food‑photo bounding box** – a second LLM (VLM) returns a JSON bounding box for the food photograph.
 4. **Crop & upload** – the image is cropped to the bounding box and the cropped picture is uploaded to the recipe.
 5. **Organise** – a cookbook (named after the PDF) and a category are created (or reused) and all successfully uploaded recipes are bulk‑categorized.
+- haven't figured out how to auto add the filter to the cookbook yet, so you'll need to add it manually for now
+- dunno if there's a way to auto-parse the ingredients through the API
 
 ## Prerequisites
 
