@@ -1,0 +1,4 @@
+pdf2image
+requests
+opencv-python
+# replace with your LLM client library, e.g., openai, anthropic, or use raw HTTP via requests

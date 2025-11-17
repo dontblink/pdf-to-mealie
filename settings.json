@@ -1,0 +1,7 @@
+{
+    "mealie_url": "https://your-mealie-instance.com",
+    "mealie_api_key": "YOUR_MEALIE_API_KEY",
+    "llm_endpoint": "https://your-llm-endpoint.com/v1/chat/completions",
+    "llm_api_key": "YOUR_LLM_API_KEY",
+    "llm_model": "gpt-4-vision-preview"
+}

@@ -1,0 +1,5 @@
+.aider*
+images
+venv
+__pycache__
+.obsidian
